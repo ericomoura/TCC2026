@@ -1,0 +1,1 @@
+This systematic literature review explores the identification, sources, evaluation methods, and impacts of bias in Large Language Models used within various Software Engineering tasks and contexts. It encompasses studies examining different types of bias in LLM-based AI tools applied to software development activities such as requirements engineering, coding, testing, and design.

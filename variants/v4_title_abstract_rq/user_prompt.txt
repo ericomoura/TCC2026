@@ -1,0 +1,11 @@
+Title: {title}
+Content: {abstract}
+Desired topic: {topic}
+
+Research Questions (the paper should contribute to answering at least one):
+- RQ1: What types of bias have been identified in the use of LLMs within Software Engineering contexts?
+- RQ1.1: Which types of bias are reported in relation to specific SE tasks (e.g., requirements engineering, coding, testing, design)?
+- RQ1.2: Which LLM-based AI assistants are associated with the identified bias types?
+- RQ1.3: What sources or origins of bias in LLMs are reported in SE contexts?
+- RQ1.4: What strategies or methods have been used to detect or evaluate bias in LLMs applied to SE tasks?
+- RQ1.5: What impacts of bias in LLM-based tools are reported in SE contexts?

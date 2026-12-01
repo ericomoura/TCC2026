@@ -1,0 +1,28 @@
+Desired topic: {topic}
+
+Research Questions:
+- RQ1: What types of bias have been identified in the use of LLMs within Software Engineering contexts?
+- RQ1.1: Which types of bias are reported in relation to specific SE tasks (e.g., requirements engineering, coding, testing, design)?
+- RQ1.2: Which LLM-based AI assistants are associated with the identified bias types?
+- RQ1.3: What sources or origins of bias in LLMs are reported in SE contexts?
+- RQ1.4: What strategies or methods have been used to detect or evaluate bias in LLMs applied to SE tasks?
+- RQ1.5: What impacts of bias in LLM-based tools are reported in SE contexts?
+
+Inclusion Criteria (at least one must apply):
+- IC01: Studies focused on bias within LLM-assisted software engineering tasks (e.g., Requirements Engineering, Architectural Design, Implementation, Testing, Maintenance, DevOps).
+- IC02: Studies addressing bias in Software Engineering Education.
+- IC03: Research on bias detection within LLMs specifically targeting software engineering contexts (e.g., gender or nationality associations with specific technical roles/tasks).
+- IC04: Studies investigating bias in SE recruitment or interviews.
+
+Exclusion Criteria (any one is sufficient to exclude):
+- EC01: Short papers (posters, extended abstracts, editorials) and papers with limited empirical evidence, and book chapters.
+- EC02: Papers written in languages other than English.
+- EC03: Development of SE support tools without a focus on bias or fairness.
+- EC04: Studies in unrelated domains (e.g. ML, AI, medicine, geology).
+- EC05: General bias benchmarks without SE-specific tasks.
+- EC06: General evaluation of bias in LLMs without a direct link to software engineering practices.
+- EC07: Papers focused exclusively on the creation of "fair" AI algorithms.
+- EC08: Research discussing bias in SE that does not involve the use of LLMs.
+
+Title: {title}
+Content: {abstract}

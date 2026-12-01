@@ -1,0 +1,19 @@
+Title: {title}
+Content: {abstract}
+Desired topic: {topic}
+
+Inclusion Criteria (at least one must apply to include):
+- IC01: Studies focused on bias within LLM-assisted software engineering tasks (e.g., Requirements Engineering, Architectural Design, Implementation, Testing, Maintenance, DevOps).
+- IC02: Studies addressing bias in Software Engineering Education.
+- IC03: Research on bias detection within LLMs specifically targeting software engineering contexts (e.g., gender or nationality associations with specific technical roles/tasks).
+- IC04: Studies investigating bias in SE recruitment or interviews.
+
+Exclusion Criteria (any one is sufficient to exclude):
+- EC01: Short papers (posters, extended abstracts, editorials) and papers with limited empirical evidence, and book chapters.
+- EC02: Papers written in languages other than English.
+- EC03: Development of SE support tools without a focus on bias or fairness.
+- EC04: Studies in unrelated domains (e.g. ML, AI, medicine, geology).
+- EC05: General bias benchmarks without SE-specific tasks.
+- EC06: General evaluation of bias in LLMs without a direct link to software engineering practices.
+- EC07: Papers focused exclusively on the creation of "fair" AI algorithms.
+- EC08: Research discussing bias in SE that does not involve the use of LLMs.

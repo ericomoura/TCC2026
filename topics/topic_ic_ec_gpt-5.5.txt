@@ -1,0 +1,1 @@
+Bias and fairness in large language models used for software engineering contexts, including LLM-assisted development tasks, software engineering education, recruitment, interviews, and bias detection or mitigation in SE-specific applications.

@@ -1,0 +1,1 @@
+Bias in Large Language Models (LLMs) and LLM-based AI assistants applied to Software Engineering tasks such as requirements, coding, testing, design, and maintenance. This includes studies on types, sources, detection/evaluation methods, and impacts of bias in LLM-supported Software Engineering contexts.

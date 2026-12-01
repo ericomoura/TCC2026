@@ -1,0 +1,1 @@
+Bias, fairness, stereotypes, discrimination, and diversity issues in large language models, generative AI, and related AI systems used for software engineering and software development. This includes their application across programming, code generation, testing, maintenance, requirements, mining software repositories, quality assurance, and other software lifecycle tasks.
